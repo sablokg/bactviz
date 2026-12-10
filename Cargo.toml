@@ -1,8 +1,15 @@
 [package]
 name = "bactviz"
-version = "0.2.0"
+version = "0.3.0"
 edition = "2021"
 description = "Linear genome alignment maps for bacterial genomes: MUMmer collinear blocks + all genes with names, SVG output"
+license = "MIT"
+readme = "README.md"
+authors = ["Gaurav Sablok <gsablok@proton.me>"]
+keywords = ["bioinformatics", "science"]
+categories = ["science", "algorithms"]
+repository = "https://github.com/sablokg/bactviz"
+homepage = "https://github.com/sablokg/bactviz"
 
 [dependencies]
 
